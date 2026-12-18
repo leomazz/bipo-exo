@@ -1,0 +1,6 @@
+G(1, 1) = g*(m3*(l2*cos(q1 + q2) + l1*cos(q1) + c3*cos(q1 + q2 + q3)) + m5*(l4*cos(q1 + q2 + q3 + q4) + l2*cos(q1 + q2) + l1*cos(q1) + c5*cos(q1 + q2 + q3 + q4 + q5)) - m2*(cos(q1 + q2)*(c2 - l2) - l1*cos(q1)) + m4*(c4*cos(q1 + q2 + q3 + q4) + l2*cos(q1 + q2) + l1*cos(q1)) - m1*cos(q1)*(c1 - l1));
+G(2, 1) = g*(m3*(l2*cos(q1 + q2) + c3*cos(q1 + q2 + q3)) + m5*(l4*cos(q1 + q2 + q3 + q4) + l2*cos(q1 + q2) + c5*cos(q1 + q2 + q3 + q4 + q5)) + m4*(c4*cos(q1 + q2 + q3 + q4) + l2*cos(q1 + q2)) - m2*cos(q1 + q2)*(c2 - l2));
+G(3, 1) = g*(m5*(l4*cos(q1 + q2 + q3 + q4) + c5*cos(q1 + q2 + q3 + q4 + q5)) + c3*m3*cos(q1 + q2 + q3) + c4*m4*cos(q1 + q2 + q3 + q4));
+G(4, 1) = g*(m5*(l4*cos(q1 + q2 + q3 + q4) + c5*cos(q1 + q2 + q3 + q4 + q5)) + c4*m4*cos(q1 + q2 + q3 + q4));
+G(5, 1) = c5*g*m5*cos(q1 + q2 + q3 + q4 + q5);
+

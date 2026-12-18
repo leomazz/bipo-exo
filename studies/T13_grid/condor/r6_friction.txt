@@ -1,0 +1,4 @@
+B_mu0.24_cf0.2, _r6, T13_grid/out/B_mu0.24_cf0_r4up/z_B_mu0.24_cf0.npy
+B_mu0.24_cf0.5, _r6, T13_grid/out/B_mu0.24_cf0_r4up/z_B_mu0.24_cf0.npy
+B_mu0.24_cf0.2, _r6f, T13_grid/out/B_mu0.24_r4up/z_B_mu0.24.npy
+B_mu0.24_cf0.5, _r6f, T13_grid/out/B_mu0.24_r4up/z_B_mu0.24.npy

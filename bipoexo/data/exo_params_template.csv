@@ -1,0 +1,6 @@
+segment,m,I,l,d_com
+stance shank,0.1016,1.905e-04,0.15,0.075
+stance thigh,0.312,5.85e-04,0.15,0.075
+pelvis,0.6,1.5e-03,0.2095,0.03
+swing thigh,0.312,5.85e-04,0.15,0.075
+swing shank,0.1016,1.905e-04,0.15,0.075

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+bipoexo/_generated.py
+studies/**/out/
+studies/**/logs_local/
+results/

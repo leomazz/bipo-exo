@@ -1,0 +1,7 @@
+D10_mu0.24_cf0, _r5d0, T13_grid/out/D0_mu0.24_cf0_r4up/z_D0_mu0.24_cf0.npy
+D25_mu0.24_cf0, _r5d0, T13_grid/out/D0_mu0.24_cf0_r4up/z_D0_mu0.24_cf0.npy
+D50_mu0.24_cf0, _r5d0, T13_grid/out/D0_mu0.24_cf0_r4up/z_D0_mu0.24_cf0.npy
+D25_mu0.24_cf0, _r5last, T13_grid/out/D25_mu0.24_cf0_r4up/z_D25_mu0.24_cf0_last.npy
+D50_mu0.24_cf0, _r5last, T13_grid/out/D50_mu0.24_cf0_r4up/z_D50_mu0.24_cf0_last.npy
+B_mu0.12_cf0, _r5b24, T13_grid/out/B_mu0.24_cf0_r4up/z_B_mu0.24_cf0.npy
+B_mu0.36_cf0, _r5b24, T13_grid/out/B_mu0.24_cf0_r4up/z_B_mu0.24_cf0.npy
